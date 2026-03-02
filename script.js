@@ -4,11 +4,11 @@ if (YEAR_EL) YEAR_EL.textContent = new Date().getFullYear();
 
 // --- Configuration des heures d'ouverture ---
 const OPENING_HOURS = {
-  1: { start: '08:00', end: '18:00' }, // Lundi
-  2: { start: '08:00', end: '18:00' }, // Mardi
-  3: { start: '08:00', end: '18:00' }, // Mercredi
-  4: { start: '08:00', end: '18:00' }, // Jeudi
-  5: { start: '08:00', end: '18:00' }, // Vendredi
+  1: { start: '08:00', end: '17:00' }, // Lundi
+  2: { start: '08:00', end: '17:00' }, // Mardi
+  3: { start: '08:00', end: '17:00' }, // Mercredi
+  4: { start: '08:00', end: '17:00' }, // Jeudi
+  5: { start: '08:00', end: '17:00' }, // Vendredi
   6: { start: '09:00', end: '14:00' }, // Samedi
   0: null                                 // Dimanche
 };
@@ -46,7 +46,7 @@ const VCF = `BEGIN:VCARD
 VERSION:3.0
 N:Prenom;Nom;;;
 FN:Nom Prénom
-ORG:SOLIDIAGUI GROUPE
+ORG:GANDAL CONSULTING
 TITLE:Fonction / Métier
 TEL;TYPE=CELL:+224622018851
 EMAIL:mybarry@solidiagui.com
